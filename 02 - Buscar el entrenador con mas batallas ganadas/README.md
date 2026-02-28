@@ -1,0 +1,3 @@
+Afiancemos nuestros conocimientos del iterador externo con este ejercicio. Tenemos una lista de entrenadores, y queremos saber cuál es el que ganó más batallas. En caso de que dos entrenadores hayan ganado la misma cantidad de batallas, se debe devolver el que menos batallas perdió de los dos. Al igual que en el ejercicio anterior, se recibe el iterador de la lista.
+
+La estructura del entrenador se encuentra en el archivo `solucion.h`. No olvidar revisar los parámetros recibidos! Se puede recorrer una lista con el iterador, si ese iterador es nulo? En caso de recibirse un parámetro NULL, devolver NULL.
